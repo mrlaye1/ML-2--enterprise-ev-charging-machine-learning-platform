@@ -1,0 +1,16 @@
+{
+    "project": "Enterprise EV Charging Analytics Platform",
+    "dashboard_path": "C:\\Users\\mrlay\\Google Drive\\GITHUB\\ML\\2- enterprise-ev-charging-analytics-platform\\dashboard\\ev_charging_executive_dashboard.html",
+    "status": "Completed Successfully",
+    "output_file": "ev_charging_executive_dashboard.html",
+    "selected_regression_model": "XGBoost Regressor",
+    "regression_optimization_method": "RandomizedSearchCV",
+    "selected_classification_model": "XGBoost Classifier",
+    "classification_optimization_method": "Bayesian Optimization",
+    "selected_anomaly_model": "Elliptic Envelope",
+    "cross_validation_folds": 5,
+    "grid_search_enabled": false,
+    "randomized_search_enabled": true,
+    "bayesian_optimization_enabled": true,
+    "genetic_optimization_enabled": true
+}

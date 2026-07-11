@@ -1,0 +1,8 @@
+Step,Runtime_Seconds,Runtime_Minutes
+Load Executive Inputs,0.09837290004361421,0.0
+Build KPI Layer,0.003539400058798492,0.0
+Build Dashboard Tables,0.08224290004000068,0.0
+Discover Interactive Figures,0.03558080003131181,0.0
+Assemble Dashboard HTML,7.013088300009258,0.12
+Save Dashboard,1.9490616000257432,0.03
+Total Runtime,9.184873100020923,0.15

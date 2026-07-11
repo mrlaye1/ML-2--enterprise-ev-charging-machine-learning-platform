@@ -1,0 +1,57 @@
+Figure_Group,Figure_Name,Figure_Path
+Data Preparation,Business Rule Pass Vs Fail,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_01_data_quality\business_rule_pass_vs_fail.html
+Data Preparation,Data Type Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_01_data_quality\data_type_distribution.html
+Data Preparation,Duplicate Analysis Summary,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_01_data_quality\duplicate_analysis_summary.html
+Data Preparation,Feature Role Counts,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_01_data_quality\feature_role_counts.html
+Data Preparation,Relational Merge Feature Expansion,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_01_data_quality\relational_merge_feature_expansion.html
+Data Preparation,Rows Before After Cleaning,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_01_data_quality\rows_before_after_cleaning.html
+Data Preparation,Source Dataset Row Counts,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_01_data_quality\source_dataset_row_counts.html
+Data Preparation,Charger Failure Class Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_03_target_analysis\charger_failure_class_distribution.html
+Data Preparation,Charger Failure Class Percentage,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_03_target_analysis\charger_failure_class_percentage.html
+Data Preparation,Charging Time Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_03_target_analysis\charging_time_distribution.html
+Data Preparation,Ambient Temperature C Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\ambient_temperature_c_distribution.html
+Data Preparation,Charging Power Kw Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\charging_power_kw_distribution.html
+Data Preparation,Charging Time Minutes Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\charging_time_minutes_distribution.html
+Data Preparation,Current A Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\current_a_distribution.html
+Data Preparation,Energy Delivered Kwh Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\energy_delivered_kwh_distribution.html
+Data Preparation,Grid Load Percent Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\grid_load_percent_distribution.html
+Data Preparation,Profit Usd Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\profit_usd_distribution.html
+Data Preparation,Queue Length Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\queue_length_distribution.html
+Data Preparation,Revenue Usd Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\revenue_usd_distribution.html
+Data Preparation,Top Outlier Features,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\top_outlier_features.html
+Data Preparation,Voltage V Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_04_outliers\voltage_v_distribution.html
+Data Preparation,Average Charging Time By Charger Type,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\average_charging_time_by_charger_type.html
+Data Preparation,Average Charging Time By Station City,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\average_charging_time_by_station_city.html
+Data Preparation,Charging Power Vs Charging Time,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\charging_power_vs_charging_time.html
+Data Preparation,Composite Risk Score By Failure Class,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\composite_risk_score_by_failure_class.html
+Data Preparation,Domain Feature Count,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\domain_feature_count.html
+Data Preparation,Failure Rate By Charger Type,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\failure_rate_by_charger_type.html
+Data Preparation,Failure Rate By Station City,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\failure_rate_by_station_city.html
+Data Preparation,Thermal Risk Score By Failure Class,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\thermal_risk_score_by_failure_class.html
+Data Preparation,Top Correlations With Charger Failure,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\top_correlations_with_charger_failure.html
+Data Preparation,Top Correlations With Charging Time Minutes,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\top_correlations_with_charging_time_minutes.html
+Data Preparation,Total Revenue By Station City,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src01_05_feature_relationships\total_revenue_by_station_city.html
+Model Development,Dataset Split Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_01_dataset_split\dataset_split_distribution.html
+Model Development,Failure Rate By Split,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_01_dataset_split\failure_rate_by_split.html
+Model Development,Feature Type Summary,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_01_dataset_split\feature_type_summary.html
+Model Development,Historical Feature Count,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_02_historical_features\historical_feature_count.html
+Model Development,Algorithmic Feature Count,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_03_algorithmic_features\algorithmic_feature_count.html
+Model Development,Regression Metric Comparison,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_04_regression_models\regression_metric_comparison.html
+Model Development,Regression Model Comparison,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_04_regression_models\regression_model_comparison.html
+Model Development,Classification Metric Comparison,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_05_classification_models\classification_metric_comparison.html
+Model Development,Classification Model Comparison,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_05_classification_models\classification_model_comparison.html
+Model Development,Anomaly Model Comparison,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_06_anomaly_detection\anomaly_model_comparison.html
+Model Development,Champion Model Selection,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_07_model_selection\champion_model_selection.html
+Model Development,Preprocessing Feature Type Summary,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src02_07_model_selection\preprocessing_feature_type_summary.html
+Model Evaluation,Actual Vs Predicted Charging Time,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_01_regression_evaluation\actual_vs_predicted_charging_time.html
+Model Evaluation,Regression Metric Summary,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_01_regression_evaluation\regression_metric_summary.html
+Model Evaluation,Regression Residual Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_01_regression_evaluation\regression_residual_distribution.html
+Model Evaluation,Classification Metric Summary,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_02_classification_evaluation\classification_metric_summary.html
+Model Evaluation,Confusion Matrix,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_02_classification_evaluation\confusion_matrix.html
+Model Evaluation,Precision Recall Curve,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_02_classification_evaluation\precision_recall_curve.html
+Model Evaluation,Roc Curve,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_02_classification_evaluation\roc_curve.html
+Model Evaluation,Predicted Failure Volume By Threshold,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_03_threshold_analysis\predicted_failure_volume_by_threshold.html
+Model Evaluation,Threshold Analysis,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_03_threshold_analysis\threshold_analysis.html
+Model Evaluation,Anomaly Model Comparison,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_04_anomaly_evaluation\anomaly_model_comparison.html
+Model Evaluation,Test Anomaly Score Distribution,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_04_anomaly_evaluation\test_anomaly_score_distribution.html
+Model Evaluation,Business Impact Summary,C:\Users\mrlay\Google Drive\GITHUB\ML\2- enterprise-ev-charging-analytics-platform\figures\src03_05_business_impact\business_impact_summary.html
